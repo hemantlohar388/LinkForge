@@ -64,3 +64,23 @@ class Tests(unittest.TestCase):
                                   capture_output=True, check=True).stdout
         self.assertIn('use', run_tool('humanize.py'))
         self.assertEqual(json.loads(run_tool('detect.py', '--json'))['verdict'], 'FLAGGED')
+
+    def test_check_missing_asset(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cmd = [sys.executable, str(ROOT/'install.py'), tmp]
+            check = cmd + ['--check']
+            self.assertNotEqual(subprocess.run(check, capture_output=True).returncode, 0)
+            self.assertFalse(list(Path(tmp).iterdir()))
+            subprocess.run(cmd, check=True, capture_output=True)
+            subprocess.run(check, check=True, capture_output=True)
+            (Path(tmp)/'.agents/skills/linkforge-post/hooks.json').unlink()
+            self.assertNotEqual(subprocess.run(check, capture_output=True).returncode, 0)
+
+    def test_conflict_prevents_partial_install(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp)/'.agents/skills'
+            conflict = dest/'linkforge-review'
+            conflict.mkdir(parents=True)
+            result = subprocess.run([sys.executable, str(ROOT/'install.py'), tmp], capture_output=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertEqual(list(dest.iterdir()), [conflict])
