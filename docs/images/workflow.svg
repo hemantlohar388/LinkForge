@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="504" viewBox="0 0 1080 504" role="img"><title>LinkForge workflow from source notes to manual publishing</title>
+<rect x="0" y="0" width="1080" height="504" rx="24" fill="#10263d"/><text x="42" y="52" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#64ebc9">LINKFORGE   /   GOOGLE ANTIGRAVITY</text>
+<text x="40" y="111" font-family="Arial, sans-serif" font-weight="700" font-size="46" fill="#ffffff">From a project update to a LinkedIn post</text>
+<g transform="translate(105 163)"><rect x="0" y="0" width="158" height="102" rx="12" fill="#deebff"/><rect x="0" y="0" width="158" height="27" rx="10" fill="#8dbbff"/><rect x="0" y="18" width="158" height="10" rx="0" fill="#8dbbff"/><circle cx="16" cy="14" r="4" fill="#10263d"/><circle cx="29" cy="14" r="4" fill="#10263d"/><path d="M20 47H112 M20 64H90 M20 81H65" stroke="#3365e6" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="140" cy="85" r="29" fill="#64ebc9"/><path d="M128 85H152 M140 73V97" stroke="#10263d" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="42" y="337" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#64ebc9">01</text>
+<text x="87" y="337" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#ffffff">Share the facts</text>
+<text x="42" y="379" font-family="Arial, sans-serif" font-weight="400" font-size="24" fill="#d3e2f6">Paste notes, a README</text>
+<text x="42" y="411" font-family="Arial, sans-serif" font-weight="400" font-size="24" fill="#d3e2f6">or a product change.</text>
+<g transform="translate(316 217)"><path d="M0 0H66 M54 -12L66 0L54 12" stroke="#64ebc9" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="translate(453 163)"><rect x="-4" y="0" width="124" height="91" rx="12" fill="#6394fc"/><rect x="12" y="12" width="130" height="91" rx="12" fill="#afceff"/><rect x="28" y="24" width="132" height="90" rx="12" fill="#ffffff"/><path d="M46 48H105 M46 68H135 M46 87H120" stroke="#3365e6" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M151 -5V23 M137 9H165" stroke="#64ebc9" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="390" y="337" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#64ebc9">02</text>
+<text x="435" y="337" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#ffffff">Ask for a draft</text>
+<text x="390" y="379" font-family="Arial, sans-serif" font-weight="400" font-size="24" fill="#d3e2f6">Get three opening lines</text>
+<text x="390" y="411" font-family="Arial, sans-serif" font-weight="400" font-size="24" fill="#d3e2f6">and one complete post.</text>
+<g transform="translate(664 217)"><path d="M0 0H66 M54 -12L66 0L54 12" stroke="#64ebc9" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="translate(801 163)"><rect x="6" y="0" width="151" height="109" rx="13" fill="#ffffff"/><circle cx="32" cy="26" r="12" fill="#3365e6"/><path d="M56 22H126 M56 33H98" stroke="#82a5f8" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 57H121 M25 74H95 M25 91H74" stroke="#10263d" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="144" cy="87" r="31" fill="#64ebc9"/><path d="M129 87L140 98L160 76" stroke="#10263d" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="738" y="337" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#64ebc9">03</text>
+<text x="783" y="337" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#ffffff">Review and post</text>
+<text x="738" y="379" font-family="Arial, sans-serif" font-weight="400" font-size="24" fill="#d3e2f6">Check claims and details.</text>
+<text x="738" y="411" font-family="Arial, sans-serif" font-weight="400" font-size="24" fill="#d3e2f6">Publish it yourself.</text>
+<path d="M42 439H1038" stroke="#365068" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/><text x="42" y="478" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#64ebc9">Try it in Agent chat</text>
+<text x="254" y="478" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#ffffff">“Use linkforge-post to turn these notes into a Hinglish post.”</text>
+</svg>

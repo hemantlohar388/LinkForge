@@ -1,6 +1,10 @@
 # LinkForge
 **15 LinkedIn skills for Google Antigravity** · English · हिन्दी · Hinglish
 
+[![Share source notes, ask LinkForge for three openings and a draft, then review and publish the post yourself.](docs/images/workflow.png)](docs/images/workflow.png)
+
+[First draft](#try-your-first-draft) · [Installation](#install-in-another-project) · [All 15 skills](#choose-a-skill)
+
 Turn a verified change in your repository into a launch post, edit it in your own voice and review performance after you publish. You control publication. No LinkedIn login or API key required.
 
 [**Download ZIP**](https://github.com/hemantlohar388/LinkForge/archive/refs/heads/main.zip) · [Releases](https://github.com/hemantlohar388/LinkForge/releases) · [Report a bug](https://github.com/hemantlohar388/LinkForge/issues/new/choose) · [Contribute](CONTRIBUTING.md)
@@ -63,6 +67,10 @@ Reopen the target workspace. The read-only check verifies 15 skill headers and r
 > इस पोस्ट को सरल हिंदी में लिखो और सभी आँकड़े जाँच के लिए अलग दिखाओ।
 
 ## Choose a skill
+
+[![The 15 skills cover planning, writing posts, editing drafts, handling conversations and measuring results. The table below describes each one.](docs/images/skills.png)](docs/images/skills.png)
+
+**कौन सी skill चुनें?** नई पोस्ट के लिए `linkforge-post`, भाषा बदलने के लिए `linkforge-localize` और पोस्ट की जाँच के लिए `linkforge-review` इस्तेमाल करें।
 
 All names start with `linkforge-`. Ask in natural language or mention the full skill name.
 
