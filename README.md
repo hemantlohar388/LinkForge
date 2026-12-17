@@ -18,10 +18,10 @@ If LinkForge helped you write a post, sign in to GitHub and click **Star** at th
 
 > Use linkforge-post in Hinglish. Our team reduced proposal prep from 5 hours to 20 minutes with a template. Give me three hooks and a short draft for sales managers.
 
-**Example opening**  
+#### Example opening
 Pehle ek proposal banane mein 5 ghante lagte the. Ab ek template ke saath wahi kaam 20 minute mein ho jaata hai.
 
-**हिंदी में शुरुआत**  
+#### हिंदी में शुरुआत
 ZIP खोलें और README.md वाला फ़ोल्डर Antigravity में खोलें। Agent chat में लिखें “linkforge-localize से इस पोस्ट को आसान हिंदी में बदलो।” अपना टेक्स्ट साथ में दें।
 
 ## Install in another project
